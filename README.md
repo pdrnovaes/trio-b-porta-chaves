@@ -4,7 +4,11 @@ Três lugares para pendurar as chaves em uma base de nogueira. Cada chaveiro se 
 
 **[Baixar o kit completo em ZIP (19,6 MB)](https://github.com/pdrnovaes/trio-b-porta-chaves/releases/latest/download/Trio-B-A1-Combo.zip)** · [Projeto 3MF](https://github.com/pdrnovaes/trio-b-porta-chaves/raw/refs/heads/main/impressao/Trio-B-A1-Combo.3mf) · [Guia de montagem e gabarito A4](docs/Guia-Trio-B.pdf)
 
-![Porta-chaves sobre uma base de nogueira, com dois chaveiros pendurados e o terceiro no aparador](imagens/conjunto.png)
+## Encaixe do chaveiro
+
+![Animação 3D do Trio B. O chaveiro da direita desliza para fora, as chaves balançam e o chaveiro volta ao encaixe magnético.](imagens/encaixe.webp)
+
+[Baixar a animação com som (MP4, 5,4 s)](https://github.com/pdrnovaes/trio-b-porta-chaves/raw/refs/heads/main/imagens/encaixe.mp4) · [Ver imagem estática](imagens/conjunto.png)
 
 ## Antes de imprimir
 
@@ -29,6 +33,8 @@ Separe uma placa de madeira de **240 × 130 × 14 mm**, seis ímãs de disco de 
 - **Antes de colar**, confira se cada chaveiro é atraído pelos três suportes. Mantenha os ímãs soltos fora do alcance de crianças e animais.
 - Imprima a **página 3 do [guia](docs/Guia-Trio-B.pdf)** em A4 horizontal, em tamanho real. Meça a régua de 50 mm antes de transferir as marcas para a madeira.
 - Aguarde a cura completa do adesivo e teste a retenção com suas chaves sobre uma bancada antes de instalar a placa.
+
+![Porta-chaves sobre uma base de nogueira, com dois chaveiros pendurados e o terceiro no aparador](imagens/conjunto.png)
 
 ## Três vistas do conjunto
 
